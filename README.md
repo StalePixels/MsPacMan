@@ -4,6 +4,18 @@ An enhancer for the ZX Spectrum Next, made with [SPO/OGE](https://github.com/Sta
 
 Your copy gives the mazes, the texts, the tunes and the numbers behind the ghosts. Nothing of it is in this program, and without it the program stops at its start-up screen.
 
+<img src="docs/screenshots/title.png" width="320" height="256" alt="The title, in a frame of light bulbs"> <img src="docs/screenshots/blue-ghosts.png" width="320" height="256" alt="The first maze, of red tubes, with blue ghosts"> <img src="docs/screenshots/gold-maze.png" width="320" height="256" alt="The third maze, of gold bricks, with four ghosts">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Ms. Pac-Man Enhancer](https://spun.nextbestnetwork.com/catalogue/i9tl8n). On a Next with SPUN:
+
+```
+.spun get i9tl8n
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/i9tl8n/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/ms_pac_man](https://www.stalepixels.com/dev/spooge/ms_pac_man/).
+
 ## What you need
 
 - A ZX Spectrum Next with NextZXOS.
