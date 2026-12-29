@@ -1,0 +1,14 @@
+{
+ "regions": [
+  {"name": "tape", "page": 48, "first": "0x62C7",
+   "pieces": [{"file": 1, "offset": 7168, "length": 40249}]}
+ ],
+ "groups": [
+  {"name": "tape", "region": "tape", "page": 53, "pages": 1, "pictures": []}
+ ],
+ "sets": [],
+ "pictures": [],
+ "data": [
+  {"id": "game", "region": "tape", "address": "0x62C7", "length": 40249}
+ ]
+}
